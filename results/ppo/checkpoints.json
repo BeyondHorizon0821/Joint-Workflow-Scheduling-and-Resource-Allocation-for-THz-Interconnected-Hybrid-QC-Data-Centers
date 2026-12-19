@@ -1,0 +1,129 @@
+{
+  "environment": "template_matched_v1",
+  "common": {
+    "envs": 512,
+    "length": 100,
+    "updates": 5400,
+    "minibatch": 4096,
+    "size": 96,
+    "epochs": 4,
+    "value_epochs": 4,
+    "valid_every": 60,
+    "valid_envs": 256,
+    "critic_size": 128,
+    "lr": 0.0012,
+    "critic_lr": 0.002,
+    "gamma": 0.997,
+    "lam": 0.96,
+    "entropy": 0.012,
+    "clip": 0.2,
+    "std": 0.45,
+    "value_scale": 150.0,
+    "base_steps": 1800,
+    "standardized": true,
+    "scaler_slots": 51200,
+    "validation_seed": 430000000
+  },
+  "validation_spread": {
+    "seed": 430000000,
+    "episodes": 256,
+    "mean": 2966.035141605291,
+    "se": 36.753604401903075
+  },
+  "training_runs": [
+    {
+      "schedule": "fixed-tail",
+      "seed": 27401,
+      "updates": 5400,
+      "slots": 276480000,
+      "tail_seed": 3200000000,
+      "seconds": 1646.82
+    },
+    {
+      "schedule": "fixed-tail",
+      "seed": 27402,
+      "updates": 5400,
+      "slots": 276480000,
+      "tail_seed": 3201000000,
+      "seconds": 1627.28
+    },
+    {
+      "schedule": "fixed-tail",
+      "seed": 27403,
+      "updates": 5400,
+      "slots": 276480000,
+      "tail_seed": 3202000000,
+      "seconds": 1681.45
+    },
+    {
+      "schedule": "extended-decay",
+      "seed": 27401,
+      "updates": 5400,
+      "slots": 276480000,
+      "tail_seed": 3200000000,
+      "seconds": 1745.04
+    },
+    {
+      "schedule": "extended-decay",
+      "seed": 27402,
+      "updates": 5400,
+      "slots": 276480000,
+      "tail_seed": 3201000000,
+      "seconds": 1675.52
+    },
+    {
+      "schedule": "extended-decay",
+      "seed": 27403,
+      "updates": 5400,
+      "slots": 276480000,
+      "tail_seed": 3202000000,
+      "seconds": 1730.46
+    }
+  ],
+  "checkpoints": [
+    {
+      "path": "weights/ppo/ppo_1800.pt",
+      "description": "Original fixed endpoint",
+      "seed": 27401,
+      "schedule": "fixed-tail",
+      "update": 1800,
+      "training_slots": 92160000,
+      "validation_reward": 3533.1738503002016,
+      "parameters": 26904,
+      "sha256": "eb06c7ed62cb6e1abb50d6f0a6a77376e8e2af9f79bf7f26aa6a639d6da962f0"
+    },
+    {
+      "path": "weights/ppo/ppo_3600.pt",
+      "description": "Intermediate fixed checkpoint",
+      "seed": 27401,
+      "schedule": "fixed-tail",
+      "update": 3600,
+      "training_slots": 184320000,
+      "validation_reward": 3537.340069853193,
+      "parameters": 26904,
+      "sha256": "231c1e02b0a0ebfca8b2f07d106d916e8da9f34a83d0d46df5ab3578344db38e"
+    },
+    {
+      "path": "weights/ppo/ppo_5400.pt",
+      "description": "Extended fixed endpoint",
+      "seed": 27401,
+      "schedule": "fixed-tail",
+      "update": 5400,
+      "training_slots": 276480000,
+      "validation_reward": 3514.357575974661,
+      "parameters": 26904,
+      "sha256": "4853fe63d512bf109b2a8aacb0a91d3f848204607a226ab82c2e9fc592322e1c"
+    },
+    {
+      "path": "weights/ppo/ppo_validation_5340.pt",
+      "description": "Highest validation reward across 360 late checkpoints",
+      "seed": 27402,
+      "schedule": "extended-decay",
+      "update": 5340,
+      "training_slots": 273408000,
+      "validation_reward": 3573.880506015722,
+      "parameters": 26904,
+      "sha256": "6949a2121c22431ad94ba09749440cd46e333ff21e9389ee7dcb7ac2296e6780"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using these experiments."
+title: "Joint Workflow Scheduling and Resource Allocation for Terahertz-Interconnected Hybrid Quantum–Classical Data Centers"
+type: software
+authors:
+  - family-names: Zhou
+    given-names: Lutong
+  - family-names: Zhou
+    given-names: Wen
+  - family-names: Han
+    given-names: Chong
+repository-code: "https://github.com/BeyondHorizon0821/Joint-Workflow-Scheduling-and-Resource-Allocation-for-THz-Interconnected-Hybrid-QC-Data-Centers"
+preferred-citation:
+  type: article
+  title: "Joint Workflow Scheduling and Resource Allocation for Terahertz-Interconnected Hybrid Quantum–Classical Data Centers"
+  authors:
+    - family-names: Zhou
+      given-names: Lutong
+    - family-names: Zhou
+      given-names: Wen
+    - family-names: Han
+      given-names: Chong
+  journal: "arXiv preprint arXiv:2612.01241"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.01241v1"

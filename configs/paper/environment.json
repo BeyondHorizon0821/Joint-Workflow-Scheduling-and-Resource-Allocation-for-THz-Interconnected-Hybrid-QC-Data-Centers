@@ -1,0 +1,182 @@
+{
+  "n_qpu": 4,
+  "n_subbands": 4,
+  "steps": 1000,
+  "dt": 0.001,
+  "b_total_hz": 5000000000.0,
+  "gamma_ref_db_per_subband": [
+    18.0,
+    17.5,
+    17.0,
+    16.5
+  ],
+  "absorption_db_per_m_per_subband": [
+    0.1,
+    0.12000000000000001,
+    0.14,
+    0.16
+  ],
+  "qpu_distances_m": [
+    1.0,
+    1.5,
+    2.0,
+    2.5
+  ],
+  "pathloss_alpha": 2.0,
+  "blockage_loss_db": 25.0,
+  "p01": 0.02,
+  "p10": 0.15,
+  "fading_rho": 0.95,
+  "fading_sigma_db": 2.0,
+  "min_snr_linear": 1e-06,
+  "pf_total": 2.0,
+  "pr_total": 8.0,
+  "power_ref_per_subband": 1.0,
+  "p_loop": 0.55,
+  "kmax_choices": [
+    15,
+    20,
+    25
+  ],
+  "n_meas_choices": [
+    32,
+    64,
+    128
+  ],
+  "shots_choices": [
+    500000,
+    600000,
+    700000,
+    750000,
+    800000,
+    875000,
+    1000000
+  ],
+  "open_shots_choices": [
+    200000,
+    500000,
+    750000,
+    1000000
+  ],
+  "adaptive_loop_shots": true,
+  "enforce_shots_threshold_feasibility": false,
+  "reference_shots_value": 750000,
+  "fixed_loop_shots_value": 0,
+  "payload_scale_cu": 3.0,
+  "rho_f_payload_ratio": 0.02,
+  "enable_circuit_workloads": true,
+  "circuit_profile_mode": "template_matched_v1",
+  "circuit_type_choices": [
+    "vqe",
+    "qaoa",
+    "qml",
+    "sampling"
+  ],
+  "circuit_type_probs": [
+    0.35,
+    0.3,
+    0.2,
+    0.15
+  ],
+  "circuit_use_type_reference_shots": true,
+  "circuit_type_reference_shots": [
+    1000000,
+    750000,
+    500000,
+    500000
+  ],
+  "circuit_max_n_qubits": 32,
+  "circuit_max_depth": 160,
+  "circuit_max_gates": 4096,
+  "circuit_max_param_dim": 256,
+  "circuit_ref_depth": 64,
+  "circuit_ref_n_qubits": 16,
+  "circuit_shot_time_ref_s": 4e-09,
+  "circuit_qexec_setup_slots_loop": 1,
+  "circuit_qexec_setup_slots_open": 1,
+  "circuit_max_qexec_slots": 24,
+  "circuit_ir_bits_per_1q_gate": 1024.0,
+  "circuit_ir_bits_per_2q_gate": 2048.0,
+  "circuit_param_bits": 32.0,
+  "circuit_round_config_bits": 4096.0,
+  "circuit_reuse_loop_template": true,
+  "enable_circuit_fidelity": true,
+  "rl_observe_circuit_context": true,
+  "rl_observe_quantum_fidelity": true,
+  "circuit_fidelity_1q_error": 0.0001,
+  "circuit_fidelity_2q_error": 0.001,
+  "circuit_fidelity_readout_error": 0.005,
+  "circuit_fidelity_floor": 0.0,
+  "circuit_nominal_fidelity": 0.72,
+  "circuit_return_deadline_slack_loop": 1.8,
+  "circuit_return_deadline_slack_open": 2.0,
+  "circuit_round_deadline_slack_loop": 1.25,
+  "circuit_round_deadline_slack_open": 1.35,
+  "circuit_return_deadline_margin_loop": 2,
+  "circuit_return_deadline_margin_open": 3,
+  "circuit_round_deadline_margin_loop": 3,
+  "circuit_round_deadline_margin_open": 4,
+  "pre_slots_open": [
+    1,
+    3
+  ],
+  "qexec_slots_open": [
+    2,
+    5
+  ],
+  "post_slots_open": [
+    1,
+    2
+  ],
+  "pre_slots_loop": [
+    1,
+    2
+  ],
+  "qexec_slots_loop": [
+    2,
+    6
+  ],
+  "post_slots_loop": [
+    1,
+    2
+  ],
+  "utility_a": 1.0,
+  "utility_rho": 0.85,
+  "utility_normalization_rho": 0.0,
+  "stop_eta": 0.7,
+  "shots_utility_mode": "finite_shot_confidence",
+  "shots_utility_exponent": 0.5,
+  "shots_low_exponent": 1.5,
+  "shots_high_log_weight": 0.15,
+  "shots_utility_eta": 2.0,
+  "shots_confidence_lambda": 0.5,
+  "shots_confidence_delta_ref": 0.15,
+  "loop_reward_mode": "normalized",
+  "loop_progress_reward": 20.0,
+  "loop_lateness_weight": 4.0,
+  "loop_iteration_cost": 0.5,
+  "loop_completion_reward": 100.0,
+  "loop_target_miss_penalty": 100.0,
+  "auto_complete_on_threshold": true,
+  "cap_loop_progress_at_threshold": true,
+  "dense_round_delay_weight": 0.0,
+  "dense_return_delay_weight": 0.0,
+  "return_deadline_small_open": 6,
+  "return_deadline_medium_open": 14,
+  "return_deadline_large_open": 28,
+  "return_deadline_small_loop": 5,
+  "return_deadline_medium_loop": 12,
+  "return_deadline_large_loop": 24,
+  "round_deadline_margin_open": 4,
+  "round_deadline_margin_loop": 3,
+  "timely_open_reward": 10.0,
+  "lambda_r_open": 800.0,
+  "lambda_w_open": 1200.0,
+  "lambda_r_loop": 600.0,
+  "lambda_w_loop": 1000.0,
+  "kappa_r": 80.0,
+  "kappa_w": 50.0,
+  "stop_slack_margin": 0.0,
+  "record_trace": false,
+  "max_trace_len": 20000
+}

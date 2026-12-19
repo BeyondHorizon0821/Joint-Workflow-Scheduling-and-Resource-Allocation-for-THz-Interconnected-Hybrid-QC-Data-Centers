@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thz-qpu-scheduling"
+version = "1.0.0"
+description = "Reproducible scheduling experiments for THz-interconnected quantum-classical data centers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.2"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"thz_qpu_sim" = ["data/circuit_templates_matched_v1.json"]
+"thz_release.ppo" = ["env.cpp"]

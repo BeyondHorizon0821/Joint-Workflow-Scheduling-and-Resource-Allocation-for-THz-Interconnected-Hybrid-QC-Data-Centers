@@ -1,0 +1,74 @@
+{
+  "joint": {
+    "network": "structured_comm",
+    "sha256": "7e81cbfc9984b28ae43328acef978663591d5b11d838a2ba29e6e0d429bbe9c7"
+  },
+  "quantum": {
+    "network": "pure_quantum_actor_coherent",
+    "sha256": "392eaf8fcd0927ad161da537ac42724a010409bf8676237cf4a5da76c4234efc"
+  },
+  "rho010": {
+    "network": "structured_comm",
+    "sha256": "e4103576b7b393069c5681d0aba04393d4880bb80fd0d6580249c13c783037ab"
+  },
+  "rho020": {
+    "network": "structured_comm",
+    "sha256": "4d1fc26c6e90599ae97f8cae6a83f67ecb0feec7ea07d8d12a589051917fa491"
+  },
+  "rho030": {
+    "network": "structured_comm",
+    "sha256": "e66199be5edcf43aba04f28e3113f4bf5ec22dad6cc402675174113d2895ec27"
+  },
+  "rho040": {
+    "network": "structured_comm",
+    "sha256": "fdb82ca2b24aeccb93f23c5f51adc06f405e517112aa38b56da4cb69ee7e5b4c"
+  },
+  "rho050": {
+    "network": "structured_comm",
+    "sha256": "a12d2cf4a77c3015a8a6fb4a38b9caa77944c91f1111f9a09baeedb91b4576c9"
+  },
+  "rho060": {
+    "network": "structured_comm",
+    "sha256": "de6daf4ed9a791025ce9ae9effb427fbfe779d5bf31c3cedc5a89502cc8505a7"
+  },
+  "rho070_1": {
+    "network": "structured_comm",
+    "sha256": "32444b45b0f2cfef0c57134190af3599f1354e7cd465b5c08d114cd8c8ed3691"
+  },
+  "rho070_2": {
+    "network": "structured_comm",
+    "sha256": "01a163f588f7dad90f90f0b16e978c44cc55ede6909756df20aab0938b9eda28"
+  },
+  "rho070_3": {
+    "network": "structured_comm",
+    "sha256": "6ad4ade9aa16675eed6eb1e0ec87716ee04f90348293ca5961adce2c1ee06003"
+  },
+  "rho080_1": {
+    "network": "structured_comm",
+    "sha256": "caa478ecdb7efef9eae9450598bc296b8a5d0ae0c4e916c6d0d0061f16edb621"
+  },
+  "rho080_2": {
+    "network": "structured_comm",
+    "sha256": "fcf2cdf3578a5864dbd1166140b0881051898a1ff29f6911ba54ac4bcd52fc11"
+  },
+  "rho080_3": {
+    "network": "structured_comm",
+    "sha256": "e2a46ce7512c3ae64162d3061f53804a9d326b3e3d6ea921534cf540481b5f0b"
+  },
+  "rho090_1": {
+    "network": "structured_comm",
+    "sha256": "48d37f4746b917d6fedad5d38a17634c7d6c2a0af3f484444a7a2c81fc4df4cb"
+  },
+  "rho090_2": {
+    "network": "structured_comm",
+    "sha256": "e529c100b8326a958bb1ce4d966c7c193d2ce9d2d5cfbb95a764da0c1a79d12d"
+  },
+  "rho090_3": {
+    "network": "structured_comm",
+    "sha256": "f8356ea70882d823b7c44d3c9f9ee6cb088bd2bc33f6c70490fbb7235823eb0a"
+  },
+  "blockage": {
+    "network": "structured_comm",
+    "sha256": "89e34af9b1bc8f49e6b7e305b74178665b6b5e1dd8498d7987c5499f66c7478f"
+  }
+}

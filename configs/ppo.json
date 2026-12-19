@@ -1,0 +1,28 @@
+{
+  "sets": {
+    "paper": [
+      139000000,
+      120
+    ],
+    "previous": [
+      831000000,
+      480
+    ],
+    "independent": [
+      915000000,
+      1200
+    ],
+    "confirmation": [
+      951000000,
+      2000
+    ]
+  },
+  "weights": {
+    "ppo_1800": "eb06c7ed62cb6e1abb50d6f0a6a77376e8e2af9f79bf7f26aa6a639d6da962f0",
+    "ppo_3600": "231c1e02b0a0ebfca8b2f07d106d916e8da9f34a83d0d46df5ab3578344db38e",
+    "ppo_5400": "4853fe63d512bf109b2a8aacb0a91d3f848204607a226ab82c2e9fc592322e1c",
+    "ppo_validation_5340": "6949a2121c22431ad94ba09749440cd46e333ff21e9389ee7dcb7ac2296e6780"
+  },
+  "steps": 1000,
+  "batch_size": 20
+}
